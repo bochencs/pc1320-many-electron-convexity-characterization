@@ -1,0 +1,22 @@
+=== python3 -I -B verify_pc1320.py ===
+C0 in [0, 0]
+C1 in [-4333/2000, -4333/2000]
+C2 in [-723742857143/200000000000, -1809357142857/500000000000]
+C3 in [-3612947619049/1000000000000, -1806473809523/500000000000]
+C4 in [-455629716593/125000000000, -1822518866369/500000000000]
+C5 in [-1197435533039/500000000000, -598717766517/250000000000]
+C6 in [-430418685127/1000000000000, -53802335639/125000000000]
+PASS: exterior and remote localization, barrier coefficients, 256 remote subsets
+PASS: 64 site subsets, 27 multiplicities, 33 trap counts, 4096 Schur trials, 4096 row arrays and controls
+
+=== sh check_lean.sh ===
+'ElectronTest.sign_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectronTest.rational_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectronTest.strict_cut_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectronTest.tail_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectronTest.finite_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectronTest.linear_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectronTest.first_unique' does not depend on any axioms
+'ElectronTest.prefix_unique' depends on axioms: [Quot.sound]
+'ElectronTest.unbounded_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
